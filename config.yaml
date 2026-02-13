@@ -1,0 +1,9 @@
+mistral:
+  model: pixtral-12b-2409
+  max_tokens: 2000
+  temperature: 0
+
+open-ai:
+  model: 'gpt-4o'
+  max_tokens: 2000
+  temperature: 0
